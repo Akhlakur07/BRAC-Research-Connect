@@ -7,27 +7,27 @@
   --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   --font-display: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
 
-  --color-brand-50: #fdf2f5;
-  --color-brand-100: #fbe6ec;
-  --color-brand-200: #f6cad7;
-  --color-brand-300: #ee9fb7;
-  --color-brand-500: #9b2c4f;
-  --color-brand-600: #7b1e3c;
-  --color-brand-700: #651730;
+  --color-brand-50: #F2EFE7;
+  --color-brand-100: #C8DFDB;
+  --color-brand-200: #C8DFDB;
+  --color-brand-300: #66A3BF;
+  --color-brand-500: #66A3BF;
+  --color-brand-600: #3368A0;
+  --color-brand-700: #3368A0;
 }
 
 :root {
   color-scheme: light;
-  --brand-primary: #7b1e3c;
-  --brand-dark: #651730;
-  --brand-soft: #fdf2f5;
+  --brand-primary: #3368A0;
+  --brand-dark: #3368A0;
+  --brand-soft: #F2EFE7;
 }
 
 html {
   scroll-behavior: smooth;
   font-family: var(--font-sans);
   scrollbar-width: thin;
-  scrollbar-color: #7b1e3c #fdf2f5;
+  scrollbar-color: #3368A0 #F2EFE7;
 }
 
 ::-webkit-scrollbar {
@@ -36,21 +36,21 @@ html {
 }
 
 ::-webkit-scrollbar-track {
-  background: #fdf2f5;
+  background: #F2EFE7;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #7b1e3c;
+  background: #3368A0;
   border-radius: 9999px;
-  border: 2px solid #fdf2f5;
+  border: 2px solid #F2EFE7;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #651730;
+  background: #3368A0;
 }
 
 body {
-  background-color: #ffffff;
+  background-color: #F2EFE7;
   color: #0f172a;
   font-feature-settings: "cv02", "cv03", "cv04", "cv11";
 }
@@ -82,12 +82,12 @@ h1, h2, h3, h4, .font-display {
 .animate-fade-up { animation: fade-up 0.8s ease-out both; }
 .animate-marquee { animation: marquee 30s linear infinite; }
 .text-gradient {
-  background: linear-gradient(90deg, #7b1e3c, #c2410c 120%);
+  background: linear-gradient(90deg, #3368A0, #66A3BF 120%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
 }
 .dot-grid {
-  background-image: radial-gradient(#7b1e3c22 1.2px, transparent 1.2px);
+  background-image: radial-gradient(#3368A033 1.2px, transparent 1.2px);
   background-size: 22px 22px;
 }

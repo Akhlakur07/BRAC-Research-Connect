@@ -263,7 +263,7 @@ const StudentDashboard = () => {
 
           <div className="flex gap-4">
             <div className="bg-brand-50 rounded-2xl p-4 shadow-sm flex items-center gap-3 min-w-[150px]">
-              <FileText className="w-6 h-6 text-[#7b1e3c]" />
+              <FileText className="w-6 h-6 text-[#3368A0]" />
               <div>
                 <div className="text-sm text-slate-600">
                   Proposals
@@ -275,7 +275,7 @@ const StudentDashboard = () => {
             </div>
 
             <div className="bg-brand-50 rounded-2xl p-4 shadow-sm flex items-center gap-3 min-w-[150px]">
-              <UserCheck className="w-6 h-6 text-[#7b1e3c]" />
+              <UserCheck className="w-6 h-6 text-[#3368A0]" />
               <div>
                 <div className="text-sm text-slate-600">
                   Supervisor
@@ -287,7 +287,7 @@ const StudentDashboard = () => {
             </div>
 
             <div className="bg-brand-50 rounded-2xl p-4 shadow-sm flex items-center gap-3 min-w-[150px]">
-              <BookOpen className="w-6 h-6 text-[#7b1e3c]" />
+              <BookOpen className="w-6 h-6 text-[#3368A0]" />
               <div>
                 <div className="text-sm text-slate-600">
                   Saved Papers
@@ -304,13 +304,13 @@ const StudentDashboard = () => {
         <div className="flex flex-wrap gap-3 mb-6">
           <button
             onClick={gotoRecommendedPapers}
-            className="px-4 py-2 bg-[#7b1e3c] text-white rounded-2xl hover:bg-[#651730] transition"
+            className="px-4 py-2 bg-[#3368A0] text-white rounded-2xl hover:bg-[#3368A0] transition"
           >
             View Recommended Papers
           </button>
           <button
             onClick={gotoSearchPapers}
-            className="px-4 py-2 border border-[#7b1e3c] text-[#7b1e3c] rounded-2xl hover:bg-[#7b1e3c] hover:text-white transition"
+            className="px-4 py-2 border border-[#3368A0] text-[#3368A0] rounded-2xl hover:bg-[#3368A0] hover:text-white transition"
           >
             <Search className="inline w-4 h-4 mr-2" /> Search Papers
           </button>
@@ -395,7 +395,7 @@ const StudentDashboard = () => {
                           </div>
                           <Link
                             to="/view-proposals"
-                            className="text-xs text-[#7b1e3c] hover:underline mt-2 inline-block"
+                            className="text-xs text-[#3368A0] hover:underline mt-2 inline-block"
                           >
                             View details
                           </Link>
@@ -442,7 +442,7 @@ const StudentDashboard = () => {
                 <h3 className="text-lg font-semibold text-brand-700">
                   Upcoming Deadlines
                 </h3>
-                <Clock className="w-5 h-5 text-[#7b1e3c]" />
+                <Clock className="w-5 h-5 text-[#3368A0]" />
               </div>
 
               {deadlines.length === 0 ? (
@@ -451,7 +451,7 @@ const StudentDashboard = () => {
                 <ul className="space-y-3">
                   {deadlines.slice(0, 6).map((d) => (
                     <li key={d._id || d.id} className="flex items-start gap-3">
-                      <Calendar className="w-5 h-5 text-[#7b1e3c] mt-1" />
+                      <Calendar className="w-5 h-5 text-[#3368A0] mt-1" />
                       <div>
                         <div className="text-sm text-brand-700">
                           {d.title}
@@ -474,7 +474,7 @@ const StudentDashboard = () => {
                 <h3 className="text-lg font-semibold text-brand-700">
                   Upcoming Meetings
                 </h3>
-                <Clock className="w-5 h-5 text-[#7b1e3c]" />
+                <Clock className="w-5 h-5 text-[#3368A0]" />
               </div>
 
               {loading ? (
@@ -512,7 +512,7 @@ const StudentDashboard = () => {
                             href={meeting.meetingLink}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="text-[#7b1e3c] hover:underline text-sm flex items-center gap-1 mt-2"
+                            className="text-[#3368A0] hover:underline text-sm flex items-center gap-1 mt-2"
                           >
                             <Video className="w-4 h-4" />
                             Join Meeting
@@ -739,7 +739,7 @@ const StudentDashboard = () => {
                                 href={meeting.meetingLink}
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="ml-4 px-3 py-2 bg-[#7b1e3c] text-white rounded hover:bg-[#651730] text-sm flex items-center gap-1"
+                                className="ml-4 px-3 py-2 bg-[#3368A0] text-white rounded hover:bg-[#3368A0] text-sm flex items-center gap-1"
                               >
                                 <Video className="w-4 h-4" />
                                 Join

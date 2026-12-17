@@ -146,7 +146,7 @@ const Profile = () => {
         {/* LEFT: Update Profile */}
         <div className="flex-1 bg-white    rounded-2xl shadow-sm border border-brand-100 p-6 sm:p-8">
           <h2 className="font-display text-2xl font-bold text-brand-700 mb-6">
-            Update <span className="text-[#7b1e3c]">Profile</span>
+            Update <span className="text-[#3368A0]">Profile</span>
           </h2>
           <form onSubmit={handleSubmit} className="space-y-5">
             {[
@@ -211,7 +211,7 @@ const Profile = () => {
             <button
               type="submit"
               disabled={updating}
-              className="px-6 py-2 bg-[#7b1e3c] text-white rounded-2xl hover:bg-[#651730] transition disabled:opacity-50"
+              className="px-6 py-2 bg-[#3368A0] text-white rounded-2xl hover:bg-[#3368A0] transition disabled:opacity-50"
             >
               {updating ? "Saving..." : "Save Changes"}
             </button>
@@ -221,7 +221,7 @@ const Profile = () => {
         {/* RIGHT: Profile Overview */}
         <div className="flex-1 bg-white    rounded-2xl shadow-sm border border-brand-100 p-6 sm:p-8 flex flex-col justify-start">
           <h2 className="font-display text-2xl font-bold text-brand-700 mb-6">
-            Profile <span className="text-[#7b1e3c]">Overview</span>
+            Profile <span className="text-[#3368A0]">Overview</span>
           </h2>
 
           <div className="flex items-center gap-4 mb-4">
@@ -229,7 +229,7 @@ const Profile = () => {
               <img
                 src={student.photoUrl}
                 alt="Profile"
-                className="w-20 h-20 rounded-full object-cover border-2 border-[#7b1e3c]"
+                className="w-20 h-20 rounded-full object-cover border-2 border-[#3368A0]"
               />
             ) : (
               <div className="w-20 h-20 rounded-full bg-brand-100 flex items-center justify-center">

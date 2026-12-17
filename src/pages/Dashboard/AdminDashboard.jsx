@@ -17,31 +17,31 @@ const adminModules = [
   {
     title: "User Management",
     description: "Create, update, and delete student/supervisor accounts.",
-    icon: <Users className="w-8 h-8 text-[#7b1e3c]" />,
+    icon: <Users className="w-8 h-8 text-[#3368A0]" />,
     link: "/manage-users",
   },
   {
     title: "Assign Supervisors",
     description: "Manually or automatically assign supervisors to students.",
-    icon: <UserCheck className="w-8 h-8 text-[#7b1e3c]" />,
+    icon: <UserCheck className="w-8 h-8 text-[#3368A0]" />,
     link: "/assign-supervisor",
   },
   {
     title: "Announcements",
     description: "Broadcast notifications to all users.",
-    icon: <Bell className="w-8 h-8 text-[#7b1e3c]" />,
+    icon: <Bell className="w-8 h-8 text-[#3368A0]" />,
     link: "/announcements",
   },
   {
     title: "Search & Filtering",
     description: "Search/filter across thesis topics and research papers.",
-    icon: <Search className="w-8 h-8 text-[#7b1e3c]" />,
+    icon: <Search className="w-8 h-8 text-[#3368A0]" />,
     link: "/search",
   }, 
   {
     title: "Create or Answer FAQs and Post",
     description: "Manage frequently asked questions and publish responses.",
-    icon: <MessageCircleQuestion className="w-8 h-8 text-[#7b1e3c]" />,
+    icon: <MessageCircleQuestion className="w-8 h-8 text-[#3368A0]" />,
     link: "/manage-faqs",
   },
 ];

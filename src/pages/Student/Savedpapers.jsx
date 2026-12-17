@@ -98,13 +98,13 @@ const Savedpapers = () => {
                   href={paper.link}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex-1 text-center px-6 py-3 border border-[#7b1e3c] text-[#7b1e3c] rounded-2xl hover:bg-[#7b1e3c] hover:text-white transition font-medium"
+                  className="flex-1 text-center px-6 py-3 border border-[#3368A0] text-[#3368A0] rounded-2xl hover:bg-[#3368A0] hover:text-white transition font-medium"
                 >
                   View Paper
                 </a>
                 <button
                   onClick={() => removeBookmark(paper.paperId)}
-                  className="flex-1 text-center px-6 py-3 bg-[#7b1e3c] text-white rounded-2xl hover:bg-[#651730] transition font-medium"
+                  className="flex-1 text-center px-6 py-3 bg-[#3368A0] text-white rounded-2xl hover:bg-[#3368A0] transition font-medium"
                 >
                   Remove
                 </button>

@@ -131,7 +131,7 @@ const Recommended = () => {
                     href={paper.link}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-[#7b1e3c] hover:underline"
+                    className="text-[#3368A0] hover:underline"
                   >
                     View Paper
                   </a>

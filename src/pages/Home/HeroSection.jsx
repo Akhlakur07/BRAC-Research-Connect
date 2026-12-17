@@ -1,6 +1,8 @@
 /* eslint-disable no-unused-vars */
 import React from "react";
 import { Link } from "react-router";
+import { Lottie } from "lottie-react";
+import bannerAnimation from "../../assets/lottie/banner.json";
 import {
   ArrowRight,
   Sparkles,
@@ -91,10 +93,13 @@ const HeroSection = () => {
           <div className="relative animate-fade-up [animation-delay:150ms]">
             <div className="absolute -inset-4 bg-gradient-to-tr from-brand-600/20 to-brand-200/40 rounded-[2rem] blur-2xl" />
             <div className="relative rounded-3xl overflow-hidden border border-brand-100 shadow-2xl bg-white p-2">
-              <img
-                src="https://i.ibb.co.com/RTjKHzb5/banner.jpg"
-                alt="Thesis management illustration"
-                className="w-full h-auto rounded-2xl object-cover"
+              <Lottie
+                src={bannerAnimation}
+                loop
+                autoplay
+                role="img"
+                aria-label="Animated illustration of the thesis research journey"
+                className="w-full aspect-[580/590] rounded-2xl"
               />
             </div>
 

@@ -164,7 +164,7 @@ const SupervisorDashboard = () => {
 
           <div className="flex gap-4">
             <div className="bg-brand-50 rounded-2xl p-4 shadow-sm flex items-center gap-3 min-w-[150px]">
-              <Users className="w-6 h-6 text-[#7b1e3c]" />
+              <Users className="w-6 h-6 text-[#3368A0]" />
               <div>
                 <div className="text-sm text-slate-600">
                   Assigned Groups
@@ -176,7 +176,7 @@ const SupervisorDashboard = () => {
             </div>
 
             <div className="bg-brand-50 rounded-2xl p-4 shadow-sm flex items-center gap-3 min-w-[150px]">
-              <FileText className="w-6 h-6 text-[#7b1e3c]" />
+              <FileText className="w-6 h-6 text-[#3368A0]" />
               <div>
                 <div className="text-sm text-slate-600">
                   Pending Proposals
@@ -188,7 +188,7 @@ const SupervisorDashboard = () => {
             </div>
 
             <div className="bg-brand-50 rounded-2xl p-4 shadow-sm flex items-center gap-3 min-w-[150px]">
-              <BookOpen className="w-6 h-6 text-[#7b1e3c]" />
+              <BookOpen className="w-6 h-6 text-[#3368A0]" />
               <div>
                 <div className="text-sm text-slate-600">
                   Active Theses
@@ -203,11 +203,11 @@ const SupervisorDashboard = () => {
 
         {/* Action buttons row */}
         <div className="flex flex-wrap gap-3 mb-6">
-          <button className="px-4 py-2 bg-[#7b1e3c] text-white rounded-2xl">
+          <button className="px-4 py-2 bg-[#3368A0] text-white rounded-2xl">
             Create Announcement
           </button>
           <Link to="/search">
-            <button className="px-4 py-2 border border-[#7b1e3c] text-[#7b1e3c] rounded-2xl hover:bg-[#7b1e3c] hover:text-white transition">
+            <button className="px-4 py-2 border border-[#3368A0] text-[#3368A0] rounded-2xl hover:bg-[#3368A0] hover:text-white transition">
               <Search className="inline w-4 h-4 mr-2" /> Search Papers
             </button>
           </Link>
@@ -305,7 +305,7 @@ const SupervisorDashboard = () => {
                 <h3 className="text-lg font-semibold text-brand-700">
                   Proposals Submitted to You
                 </h3>
-                <FileText className="w-5 h-5 text-[#7b1e3c]" />
+                <FileText className="w-5 h-5 text-[#3368A0]" />
               </div>
 
               {loading ? (
@@ -351,7 +351,7 @@ const SupervisorDashboard = () => {
                               href={p.driveLink}
                               target="_blank"
                               rel="noopener noreferrer"
-                              className="text-[#7b1e3c] hover:underline"
+                              className="text-[#3368A0] hover:underline"
                             >
                               Drive Link
                             </a>
@@ -364,7 +364,7 @@ const SupervisorDashboard = () => {
                   <div className="mt-4 text-center">
                     <Link
                       to="/view-recieved-proposals"
-                      className="inline-block px-4 py-2 bg-[#7b1e3c] text-white rounded-2xl hover:bg-[#691832] transition-colors"
+                      className="inline-block px-4 py-2 bg-[#3368A0] text-white rounded-2xl hover:bg-[#3368A0] transition-colors"
                     >
                       View All Proposals
                     </Link>
@@ -379,7 +379,7 @@ const SupervisorDashboard = () => {
                 <h3 className="text-lg font-semibold text-brand-700">
                   Theses You Supervise
                 </h3>
-                <BookOpen className="w-5 h-5 text-[#7b1e3c]" />
+                <BookOpen className="w-5 h-5 text-[#3368A0]" />
               </div>
               <div className="text-slate-500">No supervised theses found.</div>
             </div>

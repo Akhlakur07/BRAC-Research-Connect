@@ -237,7 +237,7 @@ const AssignSupervisor = () => {
               onClick={() => setTab(t)}
               className={`px-3 py-1.5 rounded-2xl border text-sm ${
                 tab === t
-                  ? "bg-[#7b1e3c] text-white border-[#7b1e3c]"
+                  ? "bg-[#3368A0] text-white border-[#3368A0]"
                   : "bg-white border-brand-100 text-slate-700"
               }`}
             >
@@ -274,7 +274,7 @@ const AssignSupervisor = () => {
                       {/* Left: main info */}
                       <div className="flex-1">
                         <div className="flex items-center gap-2 mb-1">
-                          <FileText className="w-4 h-4 text-[#7b1e3c]" />
+                          <FileText className="w-4 h-4 text-[#3368A0]" />
                           <h3 className="font-semibold text-brand-700 text-lg">
                             {p.title}
                           </h3>
@@ -298,7 +298,7 @@ const AssignSupervisor = () => {
                             {p.domain.map((d) => (
                               <span
                                 key={`${p._id}-${d}`}
-                                className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs bg-[#7b1e3c]/10 text-[#7b1e3c]"
+                                className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs bg-[#3368A0]/10 text-[#3368A0]"
                               >
                                 <Tag className="w-3 h-3" />
                                 {d}
@@ -320,7 +320,7 @@ const AssignSupervisor = () => {
                               href={p.driveLink}
                               target="_blank"
                               rel="noopener noreferrer"
-                              className="inline-flex items-center gap-1 text-[#7b1e3c] hover:underline"
+                              className="inline-flex items-center gap-1 text-[#3368A0] hover:underline"
                             >
                               <LinkIcon className="w-3 h-3" />
                               Drive link
@@ -473,7 +473,7 @@ const AssignSupervisor = () => {
                         key={sid}
                         className={`p-3 rounded-2xl border ${
                           selectedSemesterId === sid
-                            ? "border-[#7b1e3c] bg-[#7b1e3c]/5"
+                            ? "border-[#3368A0] bg-[#3368A0]/5"
                             : "border-brand-100"
                         }`}
                       >
@@ -534,7 +534,7 @@ const AssignSupervisor = () => {
                   !selectedSemesterId ||
                   (capacityBySemester[selectedSemesterId] || 0) >= MAX_PER_SEM
                 }
-                className="flex-1 px-4 py-2 rounded-2xl bg-[#7b1e3c] text-white hover:bg-[#691832] disabled:opacity-60"
+                className="flex-1 px-4 py-2 rounded-2xl bg-[#3368A0] text-white hover:bg-[#3368A0] disabled:opacity-60"
               >
                 {assigningId === semModalProposal._id
                   ? "Assigning…"

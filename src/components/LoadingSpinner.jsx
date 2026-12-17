@@ -13,7 +13,7 @@ const LoadingSpinner = ({
       role="status"
       aria-live="polite"
     >
-      <span className="loading loading-spinner loading-lg text-[#7b1e3c]" />
+      <span className="loading loading-spinner loading-lg text-[#3368A0]" />
       {message && (
         <p
           className={`text-slate-600 font-medium ${

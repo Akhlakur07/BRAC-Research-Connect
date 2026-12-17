@@ -200,7 +200,7 @@ const Searchpaper = () => {
             href={paper.link}
             target="_blank"
             rel="noopener noreferrer"
-            className="text-[#7b1e3c] hover:underline"
+            className="text-[#3368A0] hover:underline"
           >
             View Paper
           </a>
@@ -209,7 +209,7 @@ const Searchpaper = () => {
             <button
               onClick={() => bookmarkPaper(paper)}
               disabled={savingId === paper.id || isBookmarked}
-              className="bg-[#7b1e3c] hover:bg-[#691832] text-white px-3 py-1 rounded disabled:opacity-50 disabled:cursor-not-allowed transition-colors"
+              className="bg-[#3368A0] hover:bg-[#3368A0] text-white px-3 py-1 rounded disabled:opacity-50 disabled:cursor-not-allowed transition-colors"
             >
               {isBookmarked
                 ? "Bookmarked"
@@ -222,7 +222,7 @@ const Searchpaper = () => {
           {isSupervisor && (
             <button
               onClick={() => recommendPaper(paper)}
-              className="bg-[#7b1e3c] hover:bg-[#691832] text-white px-3 py-1 rounded transition-colors"
+              className="bg-[#3368A0] hover:bg-[#3368A0] text-white px-3 py-1 rounded transition-colors"
             >
               Recommend Paper
             </button>
@@ -245,11 +245,11 @@ const Searchpaper = () => {
           placeholder="Enter keyword or topic"
           value={query}
           onChange={(e) => setQuery(e.target.value)}
-          className="border border-brand-200 bg-white text-brand-700 p-2 flex-grow mr-2 rounded focus:outline-none focus:ring-2 focus:ring-[#7b1e3c]"
+          className="border border-brand-200 bg-white text-brand-700 p-2 flex-grow mr-2 rounded focus:outline-none focus:ring-2 focus:ring-[#3368A0]"
         />
         <button
           onClick={handleSearch}
-          className="bg-[#7b1e3c] hover:bg-[#691832] text-white px-4 py-2 rounded transition-colors"
+          className="bg-[#3368A0] hover:bg-[#3368A0] text-white px-4 py-2 rounded transition-colors"
         >
           {loading ? "Searching..." : "Search"}
         </button>
@@ -356,7 +356,7 @@ const Searchpaper = () => {
                           className={`px-3 py-1.5 text-sm rounded transition-colors ${
                             already
                               ? "bg-brand-200 text-slate-600 cursor-not-allowed   -400"
-                              : "bg-[#7b1e3c] hover:bg-[#691832] text-white"
+                              : "bg-[#3368A0] hover:bg-[#3368A0] text-white"
                           }`}
                           disabled={already || isSaving}
                           onClick={() => recommendToGroup(g._id)}
@@ -377,7 +377,7 @@ const Searchpaper = () => {
             <div className="mt-4 flex justify-end">
               <button
                 onClick={closeRecommendModal}
-                className="px-4 py-2 rounded border border-[#7b1e3c] text-[#7b1e3c] hover:bg-[#7b1e3c] hover:text-white transition-colors"
+                className="px-4 py-2 rounded border border-[#3368A0] text-[#3368A0] hover:bg-[#3368A0] hover:text-white transition-colors"
               >
                 Close
               </button>

@@ -110,7 +110,7 @@ const ManageUsers = () => {
   return (
     <section className="bg-white min-h-screen transition-colors">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-12">
-        <h1 className="font-display text-3xl font-bold text-[#7b1e3c] mb-6">Manage Users</h1>
+        <h1 className="font-display text-3xl font-bold text-[#3368A0] mb-6">Manage Users</h1>
 
         <div className="bg-white rounded-2xl shadow-md overflow-x-auto">
           <table className="min-w-full">
